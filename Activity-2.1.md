@@ -1,4 +1,4 @@
-## Host Discovery 
+## Host Discovery (Worked with James, and got support from Fatima and her group)
 * This lab focuses on using different techniques to discover hosts, and the way we did was through pings and different variations of executing pings. 
 ### Commands 
 * `#!bin/bash
