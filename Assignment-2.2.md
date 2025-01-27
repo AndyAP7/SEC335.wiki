@@ -13,4 +13,4 @@
 * Turn on remote services
 
 ## Reflection
-* This week covered a lot of different methods to scan, and what each command focuses on. Labs and assignments went very well, I didn't struggle too much at all. It was cool to discover more about Nmap, and it's functions. 
+* This week covered a lot of different methods to scan, and what each command focuses on. Labs and assignments went very well, I didn't struggle too much at all. It was cool to discover more about Nmap, and its functions. I've been exposed to Nmap previously, but I've never gone in-depth with Nmap. Now I know more about Nmap's potential as a tool. 
