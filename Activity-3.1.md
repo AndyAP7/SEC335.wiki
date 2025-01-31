@@ -1,1 +1,11 @@
-h
+## Commands
+### Nmap
+* 
+### Zone Transfer
+`* dig @(nameserver) + short NS (domain)`
+
+`* dig axfr @(nameserver) (domain) > (text file)`
+
+
+## Reflection
+* In this lab, I learned about more ways to use tools I've been previously introduced to before. As well as new ones, a reverse lookup with Nmap is something I've never done before, as well as Zone transfers. Zone transfers present you with a lot of information on hostnames and IP's. Tools that I've used, I didn't know could be used in such a way until now. 
