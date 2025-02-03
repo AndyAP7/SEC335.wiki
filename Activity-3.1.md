@@ -1,6 +1,8 @@
 ## Commands
 ### Nmap
+* `sudo nmap -Pn --open -p 53 10.0.5.0/24 -oG dns-servers2.txt`
 * 
+
 ### Zone Transfer
 * `dig @(nameserver) + short NS (domain)`
 
