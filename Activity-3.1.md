@@ -1,7 +1,7 @@
 ## Commands
 ### Nmap
 * `sudo nmap -Pn --open -p 53 10.0.5.0/24 -oG dns-servers2.txt`
-* 
+* `sudo nmap --dns-servers 10.0.5.22 -sL 10.0.5.1-254 | awk '$5 ~ /sh,*ire.org/ {print $5, $6}'`
 
 ### Zone Transfer
 * `dig @(nameserver) + short NS (domain)`
