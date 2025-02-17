@@ -11,6 +11,6 @@
 * `rsmangler --file frodo.small.txt -x 12 -m 9  -a -l -s -i -e -p -u --output frodo.mangled.txt`
 
 ## Bruteforcing
-* sudo hydra -l firstname.lastname -P wordlist.txt 10.0.5.21 -t 4 ssh
+* `sudo hydra -l firstname.lastname -P wordlist.txt 10.0.5.21 -t 4 ssh`
 
 
