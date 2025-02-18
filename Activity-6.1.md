@@ -16,6 +16,9 @@
 * To crack the unshadowed file(s) I did this: `john --wordlist=rockyou.txt complete.txt`
 * ISSUE: Forgot to unzip the file, to do so: `gunzip /usr/share/wordlists/rockyou.txt.gz`
 
+## Hashcat
+* hashcat -m 1800 -a 0 -o cracked.txt complete.txt rockyou.txt
+
 ## Cracked Passwords
 | Username | Password | Service 
 | ------------- | ------------- | --------- |
@@ -28,3 +31,6 @@
 | boromir | BoRomir2000Z | SSH
 | galadriel | galadrielarwen111 | SSH
 | gandalf.grey | gandalfrockyou| SSH
+
+## Reflection
+* While this lab was not considered very difficult, the content and what you can get from it, is very valuable. I didn't think passwords could be cracked this easily, nor did I know about any of these tools before this class. With that being said, I think password generators and managers are very useful and secure in comparison to just remembering your own passwords. 
