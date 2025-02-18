@@ -13,4 +13,5 @@
 * `unshadow etc_passwd.txt etc_shadow.txt > complete.txt`
 
 ## JTR (John the Ripper)
-* To crack the unshadowed file(s) I did this: `john --wordlist=/usr/share/wordlists/rockyou.txt.gz complete.txt`
+* To crack the unshadowed file(s) I did this: `john --wordlist=rockyou.txt complete.txt`
+* ISSUE: Forgot to unzip the file, to do so: `gunzip /usr/share/wordlists/rockyou.txt.gz`
