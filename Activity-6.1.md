@@ -32,6 +32,7 @@
 | boromir | BoRomir2000Z | SSH
 | galadriel | galadrielarwen111 | SSH
 | gandalf.grey | gandalfrockyou| SSH
+| frodo| 1Brandywine| http
 
 ## Reflection
 * While this lab was not considered very difficult, the content and what you can get from it, is very valuable. I didn't think passwords could be cracked this easily, nor did I know about any of these tools before this class. With that being said, I think password generators and managers are very useful and secure in comparison to just remembering your own passwords. 
