@@ -17,7 +17,7 @@
 * ISSUE: Forgot to unzip the file, to do so: `gunzip /usr/share/wordlists/rockyou.txt.gz`
 
 ## Hashcat
-* hashcat -m 1800 -a 0 -o cracked.txt complete.txt rockyou.txt
+* `hashcat -m 1800 -a 0 -o cracked.txt complete.txt rockyou.txt`
 
 ## Cracked Passwords
 | Username | Password | Service 
