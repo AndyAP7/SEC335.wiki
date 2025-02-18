@@ -19,6 +19,7 @@
 ## Hashcat
 * `hashcat -m 1800 -a 0 -o cracked.txt complete.txt rockyou.txt`
 
+
 ## Cracked Passwords
 | Username | Password | Service 
 | ------------- | ------------- | --------- |
