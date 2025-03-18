@@ -7,3 +7,6 @@
 ![image](https://github.com/user-attachments/assets/8cf7e1a2-527b-4fc2-b1fb-3e811b9ed912)
 
 * Credits to SwisskyRepo
+
+## Reflection
+* Reverse Shells is definitely an interesting way of communicating with another computer. I personally don't think reverse shells are all that complex, I think they're fairly easy to use and take advantage of. 
